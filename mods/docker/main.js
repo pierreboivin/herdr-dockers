@@ -6,7 +6,7 @@ const FIELDS = ["ID", "Names", "State", "Status", "Ports", 'Label "com.docker.co
 const FORMAT = FIELDS.map(f => `{{.${f}}}`).join("\t");
 
 // Fixed heights let the badge size the popup before it opens, so it sits just above the badge.
-const POPUP_WIDTH = 520, HEADER_H = 38, GROUP_H = 28, ROW_H = 26, LIST_PAD = 8, FRAME_H = 10, GAP = 4, TOP_MARGIN = 40;
+const POPUP_WIDTH = 520, HEADER_H = 38, GROUP_H = 28, ROW_H = 26, LIST_PAD = 8, FRAME_H = 10, GAP = 45, TOP_MARGIN = 40;
 // The popup's state, so the badge can close it: { open: overlayId } or { closedAt: ms }.
 const POPUP_STATE = "docker.popup";
 
